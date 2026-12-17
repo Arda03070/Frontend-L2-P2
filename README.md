@@ -20,7 +20,7 @@ Open daarna http://localhost:5173/
 - `/projecten/:id` — detail van één opdracht
 - `/opleiding` — Software Developer, mbo niveau 4
 - `/ervaring` — nog geen stage of baan, praktijk via school
-- `/contact` — telefoon, e-mail en een formulier dat lokaal controleert
+- `/contact` — e-mail en een formulier dat lokaal controleert
 
 ## Bootstrap en SASS
 
