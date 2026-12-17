@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wireframes — opdracht 2a portfolio</title>
+    <link rel="stylesheet" href="wireframe.css" />
+  </head>
+  <body>
+    <header class="sheet-head">
+      <p class="choice">Keuze: opdracht 2a, een portfolio</p>
+      <h1>Wireframes</h1>
+      <p class="intro">
+        Dit is de indeling van de site, nog zonder Bootstrap-kleuren. De
+        uitgewerkte versie staat in de React-app: home, projecten, opleiding,
+        ervaring en contact.
+      </p>
+    </header>
+
+    <main class="board">
+      <section class="frame">
+        <h2>Home, desktop</h2>
+        <p>Hallo-tekst, vaardigheden en drie recente opdrachten naast elkaar.</p>
+        <div class="screen">
+          <div class="bar">
+            <span class="brand">Naam</span>
+            <div class="menu">
+              <span>Home</span>
+              <span>Projecten</span>
+              <span>Opleiding</span>
+              <span>Ervaring</span>
+              <span>Contact</span>
+            </div>
+          </div>
+          <div class="body">
+            <div class="hero-block">
+              <div class="line short"></div>
+              <div class="line"></div>
+              <div class="line mid"></div>
+              <div class="actions">
+                <span class="btn">Projecten</span>
+                <span class="btn">Contact</span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="card"><span>Project 1</span><span class="btn">Open</span></div>
+              <div class="card"><span>Project 2</span><span class="btn">Open</span></div>
+              <div class="card"><span>Project 3</span><span class="btn">Open</span></div>
+            </div>
+          </div>
+          <div class="foot">Footer · opdracht 2a</div>
+        </div>
+      </section>
+
+      <section class="frame">
+        <h2>Home, telefoon</h2>
+        <p>Menu achter een knop. De kaarten komen onder elkaar.</p>
+        <div class="screen phone">
+          <div class="bar">
+            <span class="brand">Naam</span>
+            <span class="btn">Menu</span>
+          </div>
+          <div class="body">
+            <div class="hero-block">
+              <div class="line"></div>
+              <div class="line mid"></div>
+              <span class="btn">Projecten</span>
+            </div>
+            <div class="card"><span>Project 1</span></div>
+            <div class="card"><span>Project 2</span></div>
+            <div class="card"><span>Project 3</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="frame">
+        <h2>Projectdetail</h2>
+        <p>Links de inhoud, rechts rol en techniek.</p>
+        <div class="screen">
+          <div class="bar">
+            <span class="brand">Naam</span>
+            <div class="menu">
+              <span>Home</span>
+              <span>Projecten</span>
+              <span>Opleiding</span>
+              <span>Ervaring</span>
+              <span>Contact</span>
+            </div>
+          </div>
+          <div class="body">
+            <div class="line short"></div>
+            <div class="line mid"></div>
+            <div class="split">
+              <div class="card">
+                <span>Mijn bijdrage</span>
+                <div class="stack">
+                  <div class="line"></div>
+                  <div class="line"></div>
+                  <div class="line mid"></div>
+                </div>
+              </div>
+              <div class="card">
+                <span>Rol en techniek</span>
+                <div class="stack">
+                  <div class="line"></div>
+                  <div class="line short"></div>
+                </div>
+              </div>
+            </div>
+            <span class="btn">Terug</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="frame">
+        <h2>Opleiding en ervaring</h2>
+        <p>Links de opleiding, rechts werkervaring. Er is nog geen stage of baan.</p>
+        <div class="screen">
+          <div class="bar">
+            <span class="brand">Naam</span>
+            <div class="menu">
+              <span>Home</span>
+              <span>Projecten</span>
+              <span>Opleiding</span>
+              <span>Ervaring</span>
+              <span>Contact</span>
+            </div>
+          </div>
+          <div class="body">
+            <div class="split">
+              <div class="card">
+                <span>Opleiding</span>
+                <div class="stack">
+                  <div class="line"></div>
+                  <div class="line mid"></div>
+                  <div class="line short"></div>
+                </div>
+              </div>
+              <div class="card">
+                <span>Werkervaring</span>
+                <div class="stack">
+                  <div class="line"></div>
+                  <div class="line mid"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="frame">
+        <h2>Contact</h2>
+        <p>Formulier links, toelichting rechts. Verplichte velden worden gecontroleerd.</p>
+        <div class="screen">
+          <div class="bar">
+            <span class="brand">Naam</span>
+            <div class="menu">
+              <span>Home</span>
+              <span>Projecten</span>
+              <span>Opleiding</span>
+              <span>Ervaring</span>
+              <span>Contact</span>
+            </div>
+          </div>
+          <div class="body">
+            <div class="line short"></div>
+            <div class="split">
+              <div class="card">
+                <span>Formulier</span>
+                <div class="stack">
+                  <span class="field">Naam</span>
+                  <span class="field">E-mail</span>
+                  <span class="field">Onderwerp</span>
+                  <span class="field">Bericht</span>
+                  <span class="btn">Verstuur</span>
+                </div>
+              </div>
+              <div class="card">
+                <span>Toelichting</span>
+                <div class="line"></div>
+                <div class="line mid"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

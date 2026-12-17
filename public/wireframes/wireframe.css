@@ -1,0 +1,193 @@
+:root {
+  --ink: #1c1c1c;
+  --line: #222;
+  --paper: #f7f7f5;
+  --fill: #e7e7e4;
+  --fill-strong: #d0d0cc;
+  --note: #5c5c5c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 15px/1.45 "Segoe UI", sans-serif;
+}
+
+header.sheet-head {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 20px 8px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  letter-spacing: -0.03em;
+}
+
+.choice {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.intro {
+  max-width: 46rem;
+  margin: 0;
+  color: var(--note);
+}
+
+.board {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  gap: 28px;
+}
+
+.frame {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 16px;
+}
+
+.frame h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.frame p {
+  margin: 0 0 14px;
+  color: var(--note);
+  font-size: 13px;
+}
+
+.screen {
+  border: 2px solid var(--line);
+  background: #fff;
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen.phone {
+  width: 320px;
+  min-height: 640px;
+}
+
+.bar,
+.block,
+.card,
+.btn,
+.field,
+.line {
+  border: 1.5px solid var(--line);
+  background: var(--fill);
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--fill-strong);
+}
+
+.brand,
+.menu,
+.btn,
+.field {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #fff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.menu {
+  display: flex;
+  gap: 8px;
+}
+
+.body {
+  padding: 18px 14px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.hero-block {
+  min-height: 150px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.line {
+  height: 10px;
+  border: 0;
+  background: var(--fill-strong);
+}
+
+.line.short {
+  width: 42%;
+}
+
+.line.mid {
+  width: 70%;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  min-height: 140px;
+  padding: 10px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 10px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field {
+  display: block;
+  background: #fff;
+}
+
+.foot {
+  margin-top: auto;
+  padding: 10px 14px;
+  border-top: 1.5px solid var(--line);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
